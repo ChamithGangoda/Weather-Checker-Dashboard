@@ -1,0 +1,2 @@
+City: Kurunegala, LK | Temp: 32C | Condition: Broken Clouds
+City: Kandy, LK | Temp: 29C | Condition: Scattered Clouds
